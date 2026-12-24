@@ -52,7 +52,7 @@ cd backend
 pip install -e ".[dev]"        # or: uv sync
 alembic upgrade head
 
-# 4. Run the API
+# 4. Run the API 
 uvicorn app.main:app --reload
 #   GET http://localhost:8000/health        -> {"status":"ok"}
 #   GET http://localhost:8000/health/ready   -> {"status":"ok","db":"ok"}
