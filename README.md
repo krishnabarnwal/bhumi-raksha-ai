@@ -36,7 +36,7 @@ infra/    docker-compose: postgis + api + minio
 
 Python · FastAPI · SQLAlchemy 2.0 · GeoAlchemy2 · Alembic · PostgreSQL + **PostGIS** · psycopg 3 · pydantic-settings · httpx · MinIO (S3-compatible) · pytest.
 
-## Quickstart 
+## Quickstart -
 
 Prereqs: Docker Desktop (running) and Python 3.11+.
 
