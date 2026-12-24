@@ -68,7 +68,7 @@ docker compose -f infra/docker-compose.yml up --build
 docker compose -f infra/docker-compose.yml exec api alembic upgrade head
 ```
 
-## Security & secrets (§14)
+## Security & secrets (§14) 
 
 No API keys, DB passwords, or credentials are committed. Configuration comes from the environment / a local `.env` (git-ignored); `.env.example` ships placeholders only.
 
