@@ -72,6 +72,6 @@ docker compose -f infra/docker-compose.yml exec api alembic upgrade head
 
 No API keys, DB passwords, or credentials are committed. Configuration comes from the environment / a local `.env` (git-ignored); `.env.example` ships placeholders only.
 
-## License -
+## License - 
 
 MIT (prototype).
