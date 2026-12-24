@@ -8,7 +8,7 @@
 
 ## ⚠️ Data-realism notice -
 
-This is a **prototype**. Where verified government/satellite feeds are not yet wired in, the system serves clearly-labelled **`DEMO / SIMULATED`** data through a provider-adapter seam that is architected to swap in real sources without code changes. Simulated data is **never** presented as real government data, and the system does **not** claim guaranteed predictions — it outputs probabilistic risk (score / level / window / confidence / contributing factors / recommended action).......
+This is a **prototype**. Where verified government/satellite feeds are not yet wired in, the system serves clearly-labelled **`DEMO / SIMULATED`** data through a provider-adapter seam that is architected to swap in real sources without code changes. Simulated data is **never** presented as real government data, and the system does **not** claim guaranteed predictions — it outputs probabilistic risk (score / level / window / confidence / contributing factors / recommended action)........
 
 ## Project status -
 
