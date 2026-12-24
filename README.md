@@ -32,7 +32,7 @@ backend/  FastAPI (sync SQLAlchemy 2.0) + Alembic
 infra/    docker-compose: postgis + api + minio
 ```
 
-## Tech stack 
+## Tech stack -
 
 Python · FastAPI · SQLAlchemy 2.0 · GeoAlchemy2 · Alembic · PostgreSQL + **PostGIS** · psycopg 3 · pydantic-settings · httpx · MinIO (S3-compatible) · pytest.
 
