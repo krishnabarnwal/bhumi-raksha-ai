@@ -12,7 +12,7 @@ This is a **prototype**. Where verified government/satellite feeds are not yet w
 
 ## Project status -
 
-| Phase | Scope | State |
+| Phase | Scope | State  |
 |-------|-------|-------|
 | **0 — Discovery & Feasibility** | Research, data/AI feasibility, architecture, risks | ✅ [`docs/00-discovery-feasibility.md`](docs/00-discovery-feasibility.md) |
 | **1 — Backend foundation spine** | Data model, migrations, provider seam, config, health | 🚧 this repo |
