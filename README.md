@@ -44,7 +44,7 @@ Prereqs: Docker Desktop (running) and Python 3.11+.
 # 1. Configure
 cp .env.example .env
 
-# 2. Start infrastructure (PostGIS + MinIO)
+# 2. Start infrastructure (PostGIS + MinIO) 
 docker compose -f infra/docker-compose.yml up -d db minio
 
 # 3. Install backend + apply migrations (enables PostGIS, creates schema)
