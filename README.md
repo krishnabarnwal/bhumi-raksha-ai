@@ -20,7 +20,7 @@ This is a **prototype**. Where verified government/satellite feeds are not yet w
 
 Phase 1 deliberately builds **no** domain endpoints, auth logic, ML, computer vision, or frontend — only the runnable, tested foundation everything downstream attaches to.
 
-## Architecture (Phase 1) -
+## Architecture (Phase 1) - 
 
 ```
 backend/  FastAPI (sync SQLAlchemy 2.0) + Alembic
