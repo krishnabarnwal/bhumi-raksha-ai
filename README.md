@@ -57,7 +57,7 @@ uvicorn app.main:app --reload
 #   GET http://localhost:8000/health        -> {"status":"ok"}
 #   GET http://localhost:8000/health/ready   -> {"status":"ok","db":"ok"}
 
-# 5. Tests
+# 5. Tests 
 pytest
 ```
 
